@@ -4,7 +4,7 @@ This project is a beginner-friendly Streamlit dashboard for exploring a cardiova
 
 ## Project Purpose
 
-The app is designed for SEG3904 coursework and demonstrates:
+The app demonstrates:
 
 - data loading and cleaning
 - feature engineering with BMI
